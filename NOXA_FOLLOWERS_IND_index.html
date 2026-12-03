@@ -118,8 +118,8 @@ th,td{text-align:left;padding:12px;border-bottom:1px solid #eee;font-size:13px}t
 <script src="./config.js"></script>
 <script>
 const CFG=window.NOXA_CONFIG||{};
-const SUPABASE_URL=CFG.SUPABASE_URL||'https://YOUR_PROJECT.supabase.co';
-const SUPABASE_ANON_KEY=CFG.SUPABASE_ANON_KEY||'YOUR_SUPABASE_PUBLISHABLE_OR_ANON_KEY';
+const SUPABASE_URL=CFG.SUPABASE_URL||'https://ydpfcyrkrxohymvutiei.supabase.co';
+const SUPABASE_ANON_KEY=CFG.SUPABASE_ANON_KEY||'sb_publishable_OXXJrr01SKXNsc3hvyyhdw_Ey1qVuL8';
 const ready=window.supabase&&SUPABASE_URL.includes('.supabase.co')&&!SUPABASE_URL.includes('YOUR_')&&!SUPABASE_ANON_KEY.includes('YOUR_');
 const db=ready?window.supabase.createClient(SUPABASE_URL,SUPABASE_ANON_KEY,{auth:{persistSession:true,autoRefreshToken:true,detectSessionInUrl:true}}):null;
 let currentUser=null,currentProfile=null,products=[],selectedCategory='Semua',supportConversation=null,realtime=[];
